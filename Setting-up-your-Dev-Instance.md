@@ -1,0 +1,11 @@
+# Setting up your instance 
+There are many methods you can keep a GitHub Repository on your system and keep it updated.
+With this modpack, as it is instanced as a MultiMC launcher family (MultiMC, PolyMC, Prism), you will have to use one of those compatible clients. This modpack was initialized on Prism, so that will be what the guide shows, but the steps should be the same for the other two launchers.
+
+Please note that This modpack is in 1.20.1, so it uses Java 17. 
+
+## Download and install your git software of your choice.
+ For this guide, we will be using [GitHub Desktop](https://desktop.github.com/download/) as it seems to provide the best git experience on Windows with a GUI.
+
+
+
