@@ -7,5 +7,12 @@ Please note that This modpack is in 1.20.1, so it uses Java 17.
 ## Download and install your git software of your choice.
  For this guide, we will be using [GitHub Desktop](https://desktop.github.com/download/) as it seems to provide the best git experience on Windows with a GUI.
 
+## Once installed, please open the software.
+![image](https://github.com/user-attachments/assets/7e297bff-db40-4b78-aed2-05f7d6654146)
+It is optional to login using your GitHub account by clicking the skip this step button.
+## Cloning the repository. 
+![image](https://github.com/user-attachments/assets/eaa97688-6744-48e9-b226-20301d78d21c)
+
+
 
 
