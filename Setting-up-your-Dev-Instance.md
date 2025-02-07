@@ -27,9 +27,12 @@ Now, set your local path to your instances folder. The location of which can be 
 ![image](https://github.com/user-attachments/assets/7219d167-41a1-495e-bf25-bc3e8c18840f)
 ![image](https://github.com/user-attachments/assets/3044c7e1-ec88-4d69-a85a-84d181304536)
 
+Hit "Clone" and you're done!
 
+Well, actually, there is one last thing you need to do, and that is a missing file the pack is missing. The legendary, fabled **instance.cfg**!!!!
+here is the [pastebin](https://pastebin.com/9mwNUZVw) of the file. Drop that into the root of your new instance.
 
-
+Congrats! you can sync your pack whenever there's an update! This also applies tho the release branch.
 
 
 
