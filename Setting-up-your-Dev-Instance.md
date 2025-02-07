@@ -12,6 +12,10 @@ Please note that This modpack is in 1.20.1, so it uses Java 17.
 It is optional to login using your GitHub account by clicking the skip this step button.
 ## Cloning the repository. 
 ![image](https://github.com/user-attachments/assets/eaa97688-6744-48e9-b226-20301d78d21c)
+Click the "Clone a Repository button..."
+![image](https://github.com/user-attachments/assets/cdc5f3dc-b531-4027-bda8-febde56b50c7)
+Click the Url Tab.
+![image](https://github.com/user-attachments/assets/13dfe31e-7da7-4c39-ba34-ca3ee460d482)
 
 
 
